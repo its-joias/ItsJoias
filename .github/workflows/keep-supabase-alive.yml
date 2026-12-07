@@ -1,0 +1,30 @@
+name: Keep Supabase alive
+
+on:
+  schedule:
+    # Every 3 days at 12:00 UTC (09:00 in São Paulo)
+    - cron: "0 12 */3 * *"
+  workflow_dispatch: # lets you run it manually from the Actions tab
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Query Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+          SUPABASE_TABLE: ${{ secrets.SUPABASE_TABLE }}
+        run: |
+          status=$(curl -s -o response.json -w "%{http_code}" \
+            "$SUPABASE_URL/rest/v1/$SUPABASE_TABLE?select=*&limit=1" \
+            -H "apikey: $SUPABASE_ANON_KEY" \
+            -H "Authorization: Bearer $SUPABASE_ANON_KEY")
+
+          echo "HTTP status: $status"
+          cat response.json
+
+          if [ "$status" -ge 400 ]; then
+            echo "Supabase request failed"
+            exit 1
+          fi
