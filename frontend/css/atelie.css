@@ -3,8 +3,8 @@
 /* =====================================================================
    Ateliê: o front-end novo do ITS Joias (carregado por último em todas as telas).
    - menu lateral em ardósia, com ícones; a tela aberta é uma pílula salmão;
-   - papel pêssego com rascunhos de ourives (anel, pedra, corrente, brincos, hibisco e búzio);
-   - salmão para ação e destaque, verde para "deu certo"; sem amarelo;
+   - as cores originais do site: azul-petróleo, creme e dourado; rascunhos de ourives em dourado
+     (anel, pedra, corrente, brincos, hibisco e búzio);
    - títulos em Cormorant Garamond, texto em Inter, a assinatura "Leide Farias" em Parisienne.
    Só muda a aparência: as classes e os ids que os scripts usam continuam os mesmos.
    ===================================================================== */
@@ -13,167 +13,179 @@
     --fonte-titulo: "Cormorant Garamond", Georgia, "Times New Roman", serif;
     --fonte-texto: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
     --fonte-assinatura: "Parisienne", "Brush Script MT", cursive;
-
-    /* ---- claro (padrão do modelo): papel pêssego ---- */
-    --fundo: #F8ECDF;
-    --cabecalho: #2F3B42;
-    --lateral: #2F3B42;
-    --lateral-texto: #E7E0D7;
-    --lateral-suave: #A7B1B5;
-    --lateral-hover: rgba(255, 255, 255, 0.07);
-    --superficie: #FFFAF5;
-    --superficie-sutil: #FBF2E8;
-    --superficie-hover: #F6E7D9;
-    --superficie-elevada: #FFFFFF;
-    --borda: #EBD8C6;
-    --campo-borda: #C4A48E;
-    --placeholder: #9A8E86;
-    --texto-forte: #2F3B42;
-    --texto: #3F4A50;
-    --texto-suave: #6E6862;
-    --dourado: #D2654A;
-    --dourado-hover: #BF5539;
-    --sobre-dourado: #FFFFFF;
-    --destaque: #B2492E;
-    --creme: #FFFAF5;
-    --coral: #E07A5F;
-    --salmao-claro: #F4C9B6;
-    --verde: #6E9F86;
-    --sucesso-texto: #3C7259;
-    --rosa: #8F5D5D;
-    --vermelho: #C24A35;
-    --perigo-texto: #A53A25;
-    --sobre-vermelho: #FFFFFF;
-    --info: #4F6A73;
-    --azul-menu: #2F3B42;
-    --perigo-fundo: rgba(194, 74, 53, 0.10);
-    --perigo-fundo-suave: rgba(194, 74, 53, 0.05);
-    --sucesso-fundo: #E2EFE6;
-    --destaque-fundo: rgba(224, 122, 95, 0.12);
-    --alerta-fundo: rgba(224, 122, 95, 0.16);
-    --info-fundo: rgba(79, 106, 115, 0.10);
-    --fundo-modal: rgba(47, 59, 66, 0.42);
-    --sombra: 0 22px 60px rgba(90, 55, 35, 0.16);
-    --sombra-leve: 0 8px 24px rgba(90, 55, 35, 0.09);
-    --sombra-cartao: 0 1px 2px rgba(90, 55, 35, 0.05), 0 6px 18px rgba(90, 55, 35, 0.05);
-    --kpi-salmao: #F7D9CB;
-    --kpi-pessego: #FBE7D6;
-    --kpi-verde: #E2EFE6;
-    --kpi-areia: #F3E6D8;
-
-    --barra-vendidas: #E07A5F;
-    --barra-disponiveis: #81B29A;
-    --barra-perdidas: #2F3B42;
-    --fatia-outras: #C9B8A8;
-
     --raio: 10px;
-    --rascunho-opacidade: 0.8;
+
+    /* ---- escuro (padrão do site original): azul-petróleo profundo, creme e dourado ---- */
+    --fundo: #0E1728;
+    --cabecalho: #0A1220;
+    --lateral: #0A1220;
+    --lateral-texto: #F8F0DF;
+    --lateral-suave: #9EAFCA;
+    --lateral-hover: rgba(255, 255, 255, 0.06);
+    --superficie: #16243C;
+    --superficie-sutil: #13203A;
+    --superficie-hover: #1C2D49;
+    --superficie-elevada: #1A2A45;
+    --borda: #2B4264;
+    --campo-borda: #617A9B;
+    --placeholder: #8192AC;
+    --texto-forte: #F8F0DF;
+    --texto: #DCE5F5;
+    --texto-suave: #9EAFCA;
+    --dourado: #F0B735;
+    --dourado-hover: #DDA324;
+    --sobre-dourado: #182238;
+    --destaque: #F0B735;
+    --creme: #F8F0DF;
+    --coral: #E99B76;
+    --salmao-claro: #E99B76;
+    --verde: #64B99A;
+    --sucesso-texto: #64B99A;
+    --rosa: #E985A5;
+    --vermelho: #F07878;
+    --perigo-texto: #F07878;
+    --sobre-vermelho: #182238;
+    --info: #7FA6E0;
+    --azul-menu: #F8F0DF;
+    --perigo-fundo: rgba(240, 120, 120, 0.14);
+    --perigo-fundo-suave: rgba(240, 120, 120, 0.07);
+    --sucesso-fundo: rgba(100, 185, 154, 0.12);
+    --destaque-fundo: rgba(240, 183, 53, 0.08);
+    --alerta-fundo: rgba(240, 183, 53, 0.12);
+    --info-fundo: rgba(127, 166, 224, 0.13);
+    --fundo-modal: rgba(4, 9, 18, 0.68);
+    --sombra: 0 22px 60px rgba(0, 0, 0, 0.5);
+    --sombra-leve: 0 8px 24px rgba(0, 0, 0, 0.35);
+    --sombra-cartao: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --kpi-salmao: rgba(240, 120, 120, 0.14);
+    --kpi-pessego: rgba(240, 183, 53, 0.12);
+    --kpi-verde: rgba(100, 185, 154, 0.14);
+    --kpi-areia: rgba(255, 255, 255, 0.05);
+    --barra-vendidas: #F0B735;
+    --barra-disponiveis: #5786CC;
+    --barra-perdidas: #C2618C;
+    --fatia-outras: #C3CCD8;
+    --ativo-menu: #F0B735;
+    --sobre-ativo-menu: #182238;
+    --ativo-sombra: rgba(240, 183, 53, 0.25);
+    --foco: rgba(240, 183, 53, 0.25);
+    --rascunho-opacidade: 0.4;
 }
 
-/* ---- escuro: a noite em ardósia, os rascunhos em salmão apagado ---- */
 html[data-tema="escuro"],
 html:not([data-tema="claro"]) {
-    --fundo: #263037;
-    --cabecalho: #1D262B;
-    --lateral: #1D262B;
-    --lateral-texto: #E7E0D7;
-    --lateral-suave: #97A2A7;
+    --fundo: #0E1728;
+    --cabecalho: #0A1220;
+    --lateral: #0A1220;
+    --lateral-texto: #F8F0DF;
+    --lateral-suave: #9EAFCA;
     --lateral-hover: rgba(255, 255, 255, 0.06);
-    --superficie: #2E393F;
-    --superficie-sutil: #2A343A;
-    --superficie-hover: #36434A;
-    --superficie-elevada: #34414A;
-    --borda: #3F4D55;
-    --campo-borda: #7E8C92;
-    --placeholder: #8F9A9E;
-    --texto-forte: #F6EEE5;
-    --texto: #DED6CC;
-    --texto-suave: #A9B1B4;
-    --dourado: #E07A5F;
-    --dourado-hover: #E88E75;
-    --sobre-dourado: #1D262B;
-    --destaque: #F0A68F;
-    --creme: #F6EEE5;
-    --coral: #E07A5F;
-    --verde: #81B29A;
-    --sucesso-texto: #9CCBB3;
-    --rosa: #E6A7A0;
-    --vermelho: #EA846B;
-    --perigo-texto: #F2A08B;
-    --sobre-vermelho: #1D262B;
-    --info: #A9C3CB;
-    --azul-menu: #F6EEE5;
-    --perigo-fundo: rgba(234, 132, 107, 0.15);
-    --perigo-fundo-suave: rgba(234, 132, 107, 0.07);
-    --sucesso-fundo: rgba(129, 178, 154, 0.16);
-    --destaque-fundo: rgba(224, 122, 95, 0.13);
-    --alerta-fundo: rgba(224, 122, 95, 0.18);
-    --info-fundo: rgba(169, 195, 203, 0.12);
-    --fundo-modal: rgba(10, 14, 17, 0.66);
-    --sombra: 0 22px 60px rgba(0, 0, 0, 0.45);
-    --sombra-leve: 0 8px 24px rgba(0, 0, 0, 0.3);
-    --sombra-cartao: 0 1px 2px rgba(0, 0, 0, 0.2);
-    --kpi-salmao: rgba(224, 122, 95, 0.20);
-    --kpi-pessego: rgba(244, 201, 182, 0.12);
-    --kpi-verde: rgba(129, 178, 154, 0.16);
+    --superficie: #16243C;
+    --superficie-sutil: #13203A;
+    --superficie-hover: #1C2D49;
+    --superficie-elevada: #1A2A45;
+    --borda: #2B4264;
+    --campo-borda: #617A9B;
+    --placeholder: #8192AC;
+    --texto-forte: #F8F0DF;
+    --texto: #DCE5F5;
+    --texto-suave: #9EAFCA;
+    --dourado: #F0B735;
+    --dourado-hover: #DDA324;
+    --sobre-dourado: #182238;
+    --destaque: #F0B735;
+    --creme: #F8F0DF;
+    --coral: #E99B76;
+    --salmao-claro: #E99B76;
+    --verde: #64B99A;
+    --sucesso-texto: #64B99A;
+    --rosa: #E985A5;
+    --vermelho: #F07878;
+    --perigo-texto: #F07878;
+    --sobre-vermelho: #182238;
+    --info: #7FA6E0;
+    --azul-menu: #F8F0DF;
+    --perigo-fundo: rgba(240, 120, 120, 0.14);
+    --perigo-fundo-suave: rgba(240, 120, 120, 0.07);
+    --sucesso-fundo: rgba(100, 185, 154, 0.12);
+    --destaque-fundo: rgba(240, 183, 53, 0.08);
+    --alerta-fundo: rgba(240, 183, 53, 0.12);
+    --info-fundo: rgba(127, 166, 224, 0.13);
+    --fundo-modal: rgba(4, 9, 18, 0.68);
+    --sombra: 0 22px 60px rgba(0, 0, 0, 0.5);
+    --sombra-leve: 0 8px 24px rgba(0, 0, 0, 0.35);
+    --sombra-cartao: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --kpi-salmao: rgba(240, 120, 120, 0.14);
+    --kpi-pessego: rgba(240, 183, 53, 0.12);
+    --kpi-verde: rgba(100, 185, 154, 0.14);
     --kpi-areia: rgba(255, 255, 255, 0.05);
-    --barra-vendidas: #E07A5F;
-    --barra-disponiveis: #81B29A;
-    --barra-perdidas: #C9B8A8;
-    --fatia-outras: #6F7C82;
-    --rascunho-opacidade: 0.35;
+    --barra-vendidas: #F0B735;
+    --barra-disponiveis: #5786CC;
+    --barra-perdidas: #C2618C;
+    --fatia-outras: #C3CCD8;
+    --ativo-menu: #F0B735;
+    --sobre-ativo-menu: #182238;
+    --ativo-sombra: rgba(240, 183, 53, 0.25);
+    --foco: rgba(240, 183, 53, 0.25);
+    --rascunho-opacidade: 0.4;
 }
 
+/* ---- claro: creme, o menu e o texto em azul-petróleo, detalhes dourados ---- */
 html[data-tema="claro"] {
-    --fundo: #F8ECDF;
-    --cabecalho: #2F3B42;
-    --lateral: #2F3B42;
-    --lateral-texto: #E7E0D7;
-    --lateral-suave: #A7B1B5;
-    --lateral-hover: rgba(255, 255, 255, 0.07);
-    --superficie: #FFFAF5;
-    --superficie-sutil: #FBF2E8;
-    --superficie-hover: #F6E7D9;
+    --fundo: #F7F1E4;
+    --cabecalho: #123341;
+    --lateral: #123341;
+    --lateral-texto: #F8F0DF;
+    --lateral-suave: #A9BCC4;
+    --lateral-hover: rgba(255, 255, 255, 0.08);
+    --superficie: #FFFDF8;
+    --superficie-sutil: #FBF6EC;
+    --superficie-hover: #F2E9D7;
     --superficie-elevada: #FFFFFF;
-    --borda: #EBD8C6;
-    --campo-borda: #C4A48E;
-    --placeholder: #9A8E86;
-    --texto-forte: #2F3B42;
-    --texto: #3F4A50;
-    --texto-suave: #6E6862;
-    --dourado: #D2654A;
-    --dourado-hover: #BF5539;
-    --sobre-dourado: #FFFFFF;
-    --destaque: #B2492E;
-    --creme: #FFFAF5;
-    --coral: #E07A5F;
-    --verde: #6E9F86;
-    --sucesso-texto: #3C7259;
-    --rosa: #8F5D5D;
-    --vermelho: #C24A35;
-    --perigo-texto: #A53A25;
+    --borda: #E0D3BA;
+    --campo-borda: #9A8B6E;
+    --placeholder: #66737A;
+    --texto-forte: #123341;
+    --texto: #26434F;
+    --texto-suave: #556A73;
+    --dourado: #E3A82B;
+    --dourado-hover: #D09619;
+    --sobre-dourado: #172A33;
+    --destaque: #855A00;
+    --creme: #F8F0DF;
+    --coral: #C0623A;
+    --salmao-claro: #EBC77A;
+    --verde: #2F8A68;
+    --sucesso-texto: #1E6B4E;
+    --rosa: #B84A72;
+    --vermelho: #C43D30;
+    --perigo-texto: #A52A1E;
     --sobre-vermelho: #FFFFFF;
-    --info: #4F6A73;
-    --azul-menu: #2F3B42;
-    --perigo-fundo: rgba(194, 74, 53, 0.10);
-    --perigo-fundo-suave: rgba(194, 74, 53, 0.05);
-    --sucesso-fundo: #E2EFE6;
-    --destaque-fundo: rgba(224, 122, 95, 0.12);
-    --alerta-fundo: rgba(224, 122, 95, 0.16);
-    --info-fundo: rgba(79, 106, 115, 0.10);
-    --fundo-modal: rgba(47, 59, 66, 0.42);
-    --sombra: 0 22px 60px rgba(90, 55, 35, 0.16);
-    --sombra-leve: 0 8px 24px rgba(90, 55, 35, 0.09);
-    --sombra-cartao: 0 1px 2px rgba(90, 55, 35, 0.05), 0 6px 18px rgba(90, 55, 35, 0.05);
-    --kpi-salmao: #F7D9CB;
-    --kpi-pessego: #FBE7D6;
-    --kpi-verde: #E2EFE6;
-    --kpi-areia: #F3E6D8;
-    --barra-vendidas: #E07A5F;
-    --barra-disponiveis: #81B29A;
-    --barra-perdidas: #2F3B42;
-    --fatia-outras: #C9B8A8;
-    --rascunho-opacidade: 0.8;
+    --info: #2F6690;
+    --azul-menu: #1F5468;
+    --perigo-fundo: rgba(196, 61, 48, 0.10);
+    --perigo-fundo-suave: rgba(196, 61, 48, 0.05);
+    --sucesso-fundo: rgba(47, 138, 104, 0.10);
+    --destaque-fundo: rgba(227, 168, 43, 0.12);
+    --alerta-fundo: rgba(227, 168, 43, 0.16);
+    --info-fundo: rgba(47, 102, 144, 0.09);
+    --fundo-modal: rgba(18, 51, 65, 0.38);
+    --sombra: 0 22px 60px rgba(18, 51, 65, 0.20);
+    --sombra-leve: 0 8px 24px rgba(18, 51, 65, 0.12);
+    --sombra-cartao: 0 1px 2px rgba(18, 51, 65, 0.05), 0 6px 18px rgba(18, 51, 65, 0.05);
+    --kpi-salmao: rgba(196, 61, 48, 0.09);
+    --kpi-pessego: rgba(227, 168, 43, 0.14);
+    --kpi-verde: rgba(47, 138, 104, 0.10);
+    --kpi-areia: #F2E9D7;
+    --barra-vendidas: #B07F0A;
+    --barra-disponiveis: #3B6BB0;
+    --barra-perdidas: #A9466F;
+    --fatia-outras: #CFC8BA;
+    --ativo-menu: #E3A82B;
+    --sobre-ativo-menu: #172A33;
+    --ativo-sombra: rgba(227, 168, 43, 0.3);
+    --foco: rgba(227, 168, 43, 0.3);
+    --rascunho-opacidade: 0.75;
 }
 
 /* --- a página: papel com os rascunhos de ourives ------------------------ */
@@ -358,7 +370,7 @@ html:not(#_) header .marca-nome {
 
 html:not(#_) header .marca-lema {
     margin-top: 6px;
-    color: var(--coral);
+    color: var(--dourado);
     font-family: var(--fonte-assinatura);
     font-size: 21px;
     font-weight: 400;
@@ -409,9 +421,9 @@ html:not(#_) body > header nav a:focus-visible {
 }
 
 html:not(#_) body > header nav a[aria-current="page"] {
-    background: #E07A5F;
-    box-shadow: 0 6px 16px rgba(224, 122, 95, 0.28);
-    color: #FFFFFF;
+    background: var(--ativo-menu);
+    box-shadow: 0 6px 16px var(--ativo-sombra);
+    color: var(--sobre-ativo-menu);
     font-weight: 600;
 }
 
@@ -563,7 +575,7 @@ html:not(#_) :is(input, select, textarea) {
 
 html:not(#_) :is(input, select, textarea):focus {
     border-color: var(--coral);
-    box-shadow: 0 0 0 3px rgba(224, 122, 95, 0.2);
+    box-shadow: 0 0 0 3px var(--foco);
     outline: none;
 }
 
@@ -679,12 +691,12 @@ html:not(#_) .fio-total {
 
 /* o carnê do próximo dia 5: canhoto salmão */
 html:not(#_) .carne-canhoto {
-    background: #E07A5F;
-    color: #FFFFFF;
+    background: var(--dourado);
+    color: var(--sobre-dourado);
 }
 
 html:not(#_) .carne-canhoto :is(p, .carne-rotulo, .carne-data, .carne-valor, .carne-nota) {
-    color: #FFFFFF;
+    color: var(--sobre-dourado);
 }
 
 html:not(#_) .carne-valor {
@@ -707,7 +719,7 @@ html:not(#_) .corpo-login {
 }
 
 html:not(#_) .login-foto {
-    background: #F8ECDF;
+    background: #F7F1E4;
 }
 
 html:not(#_) .login-foto .arte-clara {
@@ -719,7 +731,7 @@ html:not(#_) .login-foto .arte-escura {
 }
 
 html:not(#_):not([data-tema="claro"]) .login-foto {
-    background: #283239;
+    background: #0E1728;
 }
 
 html:not(#_):not([data-tema="claro"]) .login-foto .arte-clara {
@@ -731,11 +743,11 @@ html:not(#_):not([data-tema="claro"]) .login-foto .arte-escura {
 }
 
 html:not(#_) .login-foto::after {
-    background: linear-gradient(to bottom, rgba(248, 236, 223, 0), rgba(248, 236, 223, 0.9) 62%, #F8ECDF);
+    background: linear-gradient(to bottom, rgba(247, 241, 228, 0), rgba(247, 241, 228, 0.9) 62%, #F7F1E4);
 }
 
 html:not(#_):not([data-tema="claro"]) .login-foto::after {
-    background: linear-gradient(to bottom, rgba(40, 50, 57, 0), rgba(40, 50, 57, 0.9) 62%, #283239);
+    background: linear-gradient(to bottom, rgba(14, 23, 40, 0), rgba(14, 23, 40, 0.9) 62%, #0E1728);
 }
 
 html:not(#_) .login-lado,
@@ -761,7 +773,7 @@ html:not(#_) .login-marca-lema {
 }
 
 html:not(#_) .login-assinatura {
-    color: var(--coral);
+    color: var(--destaque);
     font-family: var(--fonte-assinatura);
     font-size: clamp(26px, 2.4vw, 34px);
     line-height: 1.2;
@@ -806,7 +818,7 @@ html:not(#_) .login-cabeca strong {
 }
 
 html:not(#_) .login-cabeca span {
-    color: var(--coral);
+    color: var(--destaque);
     font-family: var(--fonte-assinatura);
     font-size: 20px;
     line-height: 1;
@@ -941,8 +953,19 @@ html:not(#_) .pilula--neutra { background: var(--kpi-areia); color: var(--texto-
 /* indicadores coloridos, como no modelo */
 html:not(#_) .indicadores {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
     gap: 12px;
+}
+
+/* a maleta tem seis números: três por linha (dois no celular), sem um sobrando sozinho */
+html:not(#_) #maleta-indicadores {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 600px) {
+    html:not(#_) #maleta-indicadores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 html:not(#_) .indicador {
@@ -969,11 +992,11 @@ html:not(#_) .indicador-rotulo {
 html:not(#_) .indicador-valor {
     color: var(--texto-forte);
     font-family: var(--fonte-titulo);
-    font-size: clamp(22px, 2vw, 28px);
+    font-size: clamp(20px, 1.8vw, 26px);
     font-variant-numeric: lining-nums;
     font-weight: 700;
     line-height: 1.15;
-    overflow-wrap: anywhere;
+    white-space: nowrap;
 }
 
 html:not(#_) .indicador--salmao .indicador-valor { color: var(--destaque); }

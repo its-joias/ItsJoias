@@ -41,7 +41,7 @@
     function aplicar(tema) {
         document.documentElement.dataset.tema = tema;
         const meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.content = tema === "claro" ? "#F4F1DE" : "#3D405B";
+        if (meta) meta.content = tema === "claro" ? "#F7F1E4" : "#0E1728";
         document.dispatchEvent(new CustomEvent("itsjoias:tema", { detail: tema }));
     }
 
