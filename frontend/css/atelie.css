@@ -830,6 +830,32 @@ html:not(#_) .corpo-login #form-login button[type="submit"] {
     font-size: 15px;
 }
 
+/* a arte do login inteira, sem corte nem véu: o papel dela é o fundo do painel
+   (a logo LF, o nome e o lema já estão na arte) */
+html:not(#_) .login-foto {
+    background: #FAF7EE;
+}
+
+html:not(#_):not([data-tema="claro"]) .login-foto {
+    background: #0E1728;
+}
+
+html:not(#_) .login-foto img {
+    object-fit: contain;
+    object-position: 50% 50%;
+    -webkit-mask-image: none;
+    mask-image: none;
+}
+
+html:not(#_) .login-foto::after {
+    display: none;
+}
+
+/* sem o rascunho no canto do formulário: o login fica só com a arte e o cartão */
+html:not(#_) .corpo-login .login-lado::after {
+    display: none;
+}
+
 /* os rascunhos também no login, no canto do formulário */
 html:not(#_) .login-lado {
     position: relative;
